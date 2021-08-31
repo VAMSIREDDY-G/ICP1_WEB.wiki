@@ -17,7 +17,29 @@ Project files on the local machine.
 
 ![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/files%20in%20desk-5.png)
 
-Adding file to project
+Added demo file to project
 
 ![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/add%20file%20to%20prjt-6.png)
+
+Commit file to project
+
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/comit%20file-7.png)
+
+Push file to cloud
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/push%20file%20to%20origin-8.png)
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/pushed%20to%20orign-9.png)
+
+Checking file on cloud
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/pushed%20to%20origin-10.png)
+
+Created an account in WebStorm IDE
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/acc%20created%20injetbrains-11.png) 
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/got%20lice-12.png)
+
+Installing WebStorm IDE
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/installing%20webstorm-13.png)
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/installed%20webstorm-14.png)
+
+
+
 
