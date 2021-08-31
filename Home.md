@@ -40,6 +40,18 @@ Installing WebStorm IDE
 ![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/installing%20webstorm-13.png)
 ![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/installed%20webstorm-14.png)
 
+Created a project
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/prjt%20created-15.png)
+
+Creating a html file 
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/creating%20html%20file-16.png)
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/index%20file-17.png)
+
+html file created
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/index%20created-18.png)
+
+Run the html file
+![](https://github.com/VAMSIREDDY-G/ICP1_WEB/blob/main/images/run%20html%20file-19.png)
 
 
 
